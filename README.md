@@ -1,6 +1,6 @@
 # mate-launcher
  
-A dark app launcher for MATE that opens with the Super (Windows) key.
+A launcher for MATE that opens with the Super (Windows) key.
  
 - Search apps and files
 - Pin apps with a right click
@@ -13,8 +13,11 @@ Built with Python and GTK 4. Needs an **X11** session. Made for Arch-based syste
  
 ```sh
 sudo pacman -S --needed git gtk4 python python-gobject python-xlib
-git clone https://github.com/YOUR_USERNAME/mate-launcher.git
+
+git clone https://github.com/NickAlexandris/mate-launcher.git
+
 cd mate-launcher
+
 python3 launcher.py --install
 ```
  
