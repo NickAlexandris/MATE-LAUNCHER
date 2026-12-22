@@ -22,7 +22,7 @@ Built with Python 3 and GTK 4. Needs an X11 session. Made for Arch-based systems
 No `sudo` needed — the launcher and its autostart entry are per-user.
 
 ```bash
-git clone [https://github.com/NickAlexandris/MATE-LAUNCHER.git](https://github.com/NickAlexandris/MATE-LAUNCHER.git)
+git clone https://github.com/NickAlexandris/MATE-LAUNCHER.git
 cd MATE-LAUNCHER
 ./install.sh
 ```
