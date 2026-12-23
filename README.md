@@ -2,6 +2,8 @@
 
 ![App launcher screenshot](screenshot.png)
 
+
+
 A lightweight app launcher for MATE that opens with the Super (Windows) key.
 
 - Search installed apps and files in your home folder
@@ -10,15 +12,9 @@ A lightweight app launcher for MATE that opens with the Super (Windows) key.
 - Pickable text/background colors, saved per user
 
 
-
-
-
-
-#new Release v_0_1
- 
 ![App launcher screenshot](screenshot2.png)
 
-In the latest release v_0_1 you can edit the background and the text colors
+
 
 
 
