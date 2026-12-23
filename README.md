@@ -11,7 +11,6 @@ A lightweight app launcher for MATE that opens with the Super (Windows) key.
 - Lock, sleep, restart and shut down from the same window
 - Pickable text/background colors, saved per user
 
-
 ![App launcher screenshot](screenshot2.png)
 
 
