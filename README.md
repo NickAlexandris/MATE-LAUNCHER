@@ -1,5 +1,5 @@
 SuperBar
-
+![App launcher screenshot](screenshot.png)
 A lightweight app launcher for MATE that opens with the Super (Windows) key.
 
 Search installed apps and files in your home folder
@@ -11,7 +11,7 @@ Lock, sleep, restart and shut down from the same window
 Pickable text/background colors, saved per user
 
 Built with Python 3 and GTK 4. Needs an X11 session. Tested on MATE in Arch Linux and Linux Mint, and it should work on any X11 desktop with GTK 4 and PyGObject.
-
+![App launcher screenshot](screenshot2.png)
 Requirements
 
 Python 3
