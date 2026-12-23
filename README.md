@@ -1,6 +1,5 @@
 # SuperBar
 
-![App launcher screenshot](screenshot.png)
 
 A lightweight app launcher for MATE that opens with the Super (Windows) key.
 
@@ -23,6 +22,7 @@ Built with Python 3 and GTK 4. Needs an X11 session. Tested on **MATE** in **Arc
 ## Install
 
 ### Arch Linux
+![App launcher screenshot](screenshot.png)
 
 ```bash
 git clone [https://github.com/NickAlexandris/MATE-LAUNCHER.git](https://github.com/NickAlexandris/MATE-LAUNCHER.git)
