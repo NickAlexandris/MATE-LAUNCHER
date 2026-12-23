@@ -9,6 +9,19 @@ A lightweight app launcher for MATE that opens with the Super (Windows) key.
 - Lock, sleep, restart and shut down from the same window
 - Pickable text/background colors, saved per user
 
+
+
+
+
+
+#new Release v_0_1
+ 
+![App launcher screenshot](screenshot2.png)
+
+In the latest release v_0_1 you can edit the background and the text colos
+
+
+
 Built with Python 3 and GTK 4. Needs an X11 session. Made for Arch-based systems running MATE, but it should work on any X11 desktop with GTK 4 and PyGObject.
 
 ## Requirements
