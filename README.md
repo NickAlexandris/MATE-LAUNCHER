@@ -1,4 +1,4 @@
-# mate-launcher
+# MATE-LAUNCHER
 
 ![App launcher screenshot](screenshot.png)
 
