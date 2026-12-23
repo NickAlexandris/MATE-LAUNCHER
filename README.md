@@ -1,4 +1,4 @@
-# Superbar
+# SuperBar
 
 ![App launcher screenshot](screenshot.png)
 
