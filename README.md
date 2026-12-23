@@ -1,4 +1,6 @@
 SuperBar
+
+
 ![App launcher screenshot](screenshot.png)
 A lightweight app launcher for MATE that opens with the Super (Windows) key.
 
