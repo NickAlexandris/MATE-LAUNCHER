@@ -1,4 +1,4 @@
-SuperBar
+#SuperBar
 
 
 ![App launcher screenshot](screenshot.png)
@@ -14,7 +14,8 @@ Pickable text/background colors, saved per user
 
 Built with Python 3 and GTK 4. Needs an X11 session. Tested on MATE in Arch Linux and Linux Mint, and it should work on any X11 desktop with GTK 4 and PyGObject.
 ![App launcher screenshot](screenshot2.png)
-Requirements
+
+##Requirements
 
 Python 3
 
@@ -26,16 +27,16 @@ An X11 session — on Wayland the compositor owns the Super key and the launcher
 
 Tested on MATE (Arch Linux & Linux Mint) — other X11 desktops with GTK 4 and PyGObject should also work
 
-Install
+##Install
 
-Arch Linux
+###Arch Linux
 
 git clone https://github.com/NickAlexandris/MATE-LAUNCHER.git
 cd MATE-LAUNCHER
 bash install.sh
 
 
-Linux Mint
+###Linux Mint
 
 git clone https://github.com/NickAlexandris/MATE-LAUNCHER.git
 cd MATE-LAUNCHER
